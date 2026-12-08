@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>SWIP and the twin network: where the evidence is read</title>
+  <meta name="description" content="An independent rerun of the SWIP reachability benchmark for counterfactual queries in ProbLog, with a viewer for every saved query.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <header class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">An independent check of a ProbLog paper</p>
+        <h1>Can one intervened program stand in for the twin network in a counterfactual query?</h1>
+        <p class="lede">Habib, Belle and He propose single world intervention programs (SWIP) for ProbLog: instead of copying the program into a factual and a counterfactual world, as the twin network does, they cut the intervened atom inside one program and answer there. The paper proves the result is never wider than the twin network and shows lower width on a reachability benchmark.</p>
+        <div id="hero-claims"></div>
+      </div>
+      <div class="hero-figure" id="saved"></div>
+    </header>
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden></div>
+  </main>
+  <footer hidden>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Efficient Counterfactual Reasoning in ProbLog via Single World Intervention Programs" (Habib, Belle, He); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

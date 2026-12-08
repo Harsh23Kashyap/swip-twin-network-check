@@ -1,0 +1,9 @@
+{
+ "slug": "swip-twin-network-check",
+ "institution": "University of Edinburgh",
+ "area": "probabilistic logic programming: counterfactual reasoning",
+ "accent": "#0d775b",
+ "type_pairing": "Hoefler Text headings / Avenir Next text / Menlo figures",
+ "archetype": "two-world drafting sheet split: question and finding left, the paired factual and intervened trees right",
+ "signature": "paired-world tree: one 10-node reachability tree drawn as the factual world and the intervened world, with the evidence node shown in the world each method reads it in"
+}

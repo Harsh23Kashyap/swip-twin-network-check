@@ -1,0 +1,299 @@
+{
+ "label": "actual local execution",
+ "slice": "development",
+ "rows": [
+  {
+   "n": 20,
+   "k": 5,
+   "seed": 0,
+   "intervened": 13,
+   "evidence": 14,
+   "swip_width": 5,
+   "tn_width": 6,
+   "seconds": 0.005
+  },
+  {
+   "n": 20,
+   "k": 5,
+   "seed": 1,
+   "intervened": 5,
+   "evidence": 3,
+   "swip_width": 6,
+   "tn_width": 7,
+   "seconds": 0.004
+  },
+  {
+   "n": 20,
+   "k": 5,
+   "seed": 2,
+   "intervened": 3,
+   "evidence": 12,
+   "swip_width": 5,
+   "tn_width": 6,
+   "seconds": 0.005
+  },
+  {
+   "n": 20,
+   "k": 5,
+   "seed": 3,
+   "intervened": 8,
+   "evidence": 18,
+   "swip_width": 6,
+   "tn_width": 7,
+   "seconds": 0.004
+  },
+  {
+   "n": 20,
+   "k": 5,
+   "seed": 4,
+   "intervened": 8,
+   "evidence": 10,
+   "swip_width": 6,
+   "tn_width": 6,
+   "seconds": 0.004
+  },
+  {
+   "n": 40,
+   "k": 5,
+   "seed": 0,
+   "intervened": 25,
+   "evidence": 27,
+   "swip_width": 5,
+   "tn_width": 6,
+   "seconds": 0.008
+  },
+  {
+   "n": 40,
+   "k": 5,
+   "seed": 1,
+   "intervened": 9,
+   "evidence": 37,
+   "swip_width": 6,
+   "tn_width": 6,
+   "seconds": 0.006
+  },
+  {
+   "n": 40,
+   "k": 5,
+   "seed": 2,
+   "intervened": 4,
+   "evidence": 6,
+   "swip_width": 5,
+   "tn_width": 7,
+   "seconds": 0.006
+  },
+  {
+   "n": 40,
+   "k": 5,
+   "seed": 3,
+   "intervened": 16,
+   "evidence": 38,
+   "swip_width": 6,
+   "tn_width": 7,
+   "seconds": 0.007
+  },
+  {
+   "n": 40,
+   "k": 5,
+   "seed": 4,
+   "intervened": 16,
+   "evidence": 20,
+   "swip_width": 5,
+   "tn_width": 6,
+   "seconds": 0.005
+  },
+  {
+   "n": 60,
+   "k": 5,
+   "seed": 0,
+   "intervened": 55,
+   "evidence": 25,
+   "swip_width": 5,
+   "tn_width": 5,
+   "seconds": 0.009
+  },
+  {
+   "n": 60,
+   "k": 5,
+   "seed": 1,
+   "intervened": 9,
+   "evidence": 37,
+   "swip_width": 5,
+   "tn_width": 5,
+   "seconds": 0.009
+  },
+  {
+   "n": 60,
+   "k": 5,
+   "seed": 2,
+   "intervened": 56,
+   "evidence": 55,
+   "swip_width": 5,
+   "tn_width": 5,
+   "seconds": 0.007
+  },
+  {
+   "n": 60,
+   "k": 5,
+   "seed": 3,
+   "intervened": 16,
+   "evidence": 38,
+   "swip_width": 5,
+   "tn_width": 7,
+   "seconds": 0.009
+  },
+  {
+   "n": 60,
+   "k": 5,
+   "seed": 4,
+   "intervened": 16,
+   "evidence": 20,
+   "swip_width": 5,
+   "tn_width": 6,
+   "seconds": 0.017
+  },
+  {
+   "n": 40,
+   "k": 1,
+   "seed": 0,
+   "intervened": 25,
+   "evidence": 27,
+   "swip_width": 4,
+   "tn_width": 5,
+   "seconds": 0.002
+  },
+  {
+   "n": 40,
+   "k": 1,
+   "seed": 1,
+   "intervened": 9,
+   "evidence": 37,
+   "swip_width": 4,
+   "tn_width": 4,
+   "seconds": 0.002
+  },
+  {
+   "n": 40,
+   "k": 1,
+   "seed": 2,
+   "intervened": 4,
+   "evidence": 6,
+   "swip_width": 4,
+   "tn_width": 5,
+   "seconds": 0.001
+  },
+  {
+   "n": 40,
+   "k": 1,
+   "seed": 3,
+   "intervened": 16,
+   "evidence": 38,
+   "swip_width": 4,
+   "tn_width": 4,
+   "seconds": 0.001
+  },
+  {
+   "n": 40,
+   "k": 1,
+   "seed": 4,
+   "intervened": 16,
+   "evidence": 20,
+   "swip_width": 4,
+   "tn_width": 5,
+   "seconds": 0.001
+  },
+  {
+   "n": 40,
+   "k": 10,
+   "seed": 0,
+   "intervened": 25,
+   "evidence": 27,
+   "swip_width": 7,
+   "tn_width": 9,
+   "seconds": 0.015
+  },
+  {
+   "n": 40,
+   "k": 10,
+   "seed": 1,
+   "intervened": 9,
+   "evidence": 37,
+   "swip_width": 7,
+   "tn_width": 7,
+   "seconds": 0.012
+  },
+  {
+   "n": 40,
+   "k": 10,
+   "seed": 2,
+   "intervened": 4,
+   "evidence": 6,
+   "swip_width": 6,
+   "tn_width": 7,
+   "seconds": 0.016
+  },
+  {
+   "n": 40,
+   "k": 10,
+   "seed": 3,
+   "intervened": 16,
+   "evidence": 38,
+   "swip_width": 9,
+   "tn_width": 9,
+   "seconds": 0.014
+  },
+  {
+   "n": 40,
+   "k": 10,
+   "seed": 4,
+   "intervened": 16,
+   "evidence": 20,
+   "swip_width": 7,
+   "tn_width": 7,
+   "seconds": 0.013
+  }
+ ],
+ "per_setting": [
+  {
+   "n": 20,
+   "k": 5,
+   "count": 5,
+   "mean_swip": 5.6,
+   "mean_tn": 6.4
+  },
+  {
+   "n": 40,
+   "k": 5,
+   "count": 5,
+   "mean_swip": 5.4,
+   "mean_tn": 6.4
+  },
+  {
+   "n": 60,
+   "k": 5,
+   "count": 5,
+   "mean_swip": 5.0,
+   "mean_tn": 5.6
+  },
+  {
+   "n": 40,
+   "k": 1,
+   "count": 5,
+   "mean_swip": 4.0,
+   "mean_tn": 4.6
+  },
+  {
+   "n": 40,
+   "k": 10,
+   "count": 5,
+   "mean_swip": 7.2,
+   "mean_tn": 7.8
+  }
+ ],
+ "summary": {
+  "instances": 25,
+  "swip_le_tn": 25,
+  "swip_lt_tn": 15,
+  "settings_mean_ordered": 5
+ }
+}

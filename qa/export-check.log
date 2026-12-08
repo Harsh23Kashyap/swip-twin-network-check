@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/swip-twin-case-seed-1000-descendant.json" website/dist/data.json
+exit 0
+ACCEPT case seed 1000 (descendant stratum)
+

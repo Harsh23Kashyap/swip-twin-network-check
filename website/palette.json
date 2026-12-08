@@ -1,0 +1,130 @@
+{
+ "pairs": [
+  {
+   "name": "ink on paper",
+   "fg": "#1d2420",
+   "bg": "#f7f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "muted on paper",
+   "fg": "#4f5a54",
+   "bg": "#f7f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "green on paper",
+   "fg": "#0d775b",
+   "bg": "#f7f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "rule on paper",
+   "fg": "#7c8680",
+   "bg": "#f7f5ef",
+   "kind": "ui"
+  },
+  {
+   "name": "ink on hover",
+   "fg": "#1d2420",
+   "bg": "#ece9df",
+   "kind": "text"
+  },
+  {
+   "name": "green on hover",
+   "fg": "#0d775b",
+   "bg": "#ece9df",
+   "kind": "text"
+  },
+  {
+   "name": "muted on hover",
+   "fg": "#4f5a54",
+   "bg": "#ece9df",
+   "kind": "text"
+  },
+  {
+   "name": "ink on card",
+   "fg": "#1d2420",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "muted on card",
+   "fg": "#4f5a54",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "green on card",
+   "fg": "#0d775b",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "rule on card",
+   "fg": "#7c8680",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink",
+   "fg": "#e6ebe7",
+   "bg": "#141a17",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted",
+   "fg": "#a9b4ae",
+   "bg": "#141a17",
+   "kind": "text"
+  },
+  {
+   "name": "dark green",
+   "fg": "#4fc29c",
+   "bg": "#141a17",
+   "kind": "text"
+  },
+  {
+   "name": "dark rule",
+   "fg": "#7f8b85",
+   "bg": "#141a17",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on card",
+   "fg": "#e6ebe7",
+   "bg": "#1d2521",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on card",
+   "fg": "#a9b4ae",
+   "bg": "#1d2521",
+   "kind": "text"
+  },
+  {
+   "name": "dark green on card",
+   "fg": "#4fc29c",
+   "bg": "#1d2521",
+   "kind": "text"
+  },
+  {
+   "name": "dark rule on card",
+   "fg": "#7f8b85",
+   "bg": "#1d2521",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on hover",
+   "fg": "#e6ebe7",
+   "bg": "#25302b",
+   "kind": "text"
+  },
+  {
+   "name": "dark green on hover",
+   "fg": "#4fc29c",
+   "bg": "#25302b",
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "descendant": {
+  "evaluated": 20,
+  "disagree": 13,
+  "skipped": 0
+ },
+ "non_descendant": {
+  "evaluated": 18,
+  "disagree": 0,
+  "skipped": 2
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["swip-twin-viewer"],
+  "steps": [
+    {"name": "choose seed 1008 in the descendant stratum", "actions": [{"click": "input[name=stratum][value=d]"}, {"select": ["#case", "1008"]}], "expect": [{"text": ["#verdict", "differ"]}, {"visible": "#viewer-figure svg"}]},
+    {"name": "draw the evidence as SWIP reads it", "actions": [{"click": "input[name=reader][value=swip]"}], "expect": [{"text": ["#viewer-figure figcaption", "SWIP reads the evidence"]}]},
+    {"name": "switch to the non-descendant stratum", "actions": [{"click": "input[name=stratum][value=n]"}], "expect": [{"text": ["#verdict", "agree to 1e-9"]}]},
+    {"name": "open the checks", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] .claim"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file} website/dist/data.json"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

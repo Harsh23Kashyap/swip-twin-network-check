@@ -1,0 +1,198 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/rows.json": "f9545a7c3356cd4e21782cf6042ee572932d2e2e2e5761db7510756355b069a5",
+  "results/extension/progress.jsonl": "4a090c50e8e631fc914c1b79deace04156b211165f0b8d51492e9eb63f9101fc",
+  "results/extension-results.json": "60f9e2281716a685cffb62018a8fec9dbb625b31b96edfb97b50e9f718690ccf",
+  "results/freeze.json": "b4503027c698d671e94e3e84c88f5952434228a46f2b2c83296ddae1abed3b6b",
+  "PROTOCOL.md": "484f7057811d5b97bc37043ac7d59e8ec8be6bb3a8a21e6bb28fa57d9062f4cd"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "96 rows, 2 per seed",
+   "ok": true,
+   "detail": "96 rows"
+  },
+  {
+   "name": "row order is seed then stratum (descendant first)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rows.json equals progress.jsonl row for row",
+   "ok": true,
+   "detail": "96 progress rows"
+  },
+  {
+   "name": "every (v', v) pair re-derived from the generator and in its stratum",
+   "ok": true,
+   "detail": "mismatched seeds: []"
+  },
+  {
+   "name": "disagree and mechanism_match flags follow the 1e-9 rule",
+   "ok": true,
+   "detail": "bad seeds: []"
+  },
+  {
+   "name": "probabilities in [0, 1]",
+   "ok": true,
+   "detail": "bad seeds: []"
+  },
+  {
+   "name": "excluded rows carry no answer",
+   "ok": true,
+   "detail": "bad seeds: []"
+  },
+  {
+   "name": "descendant evaluated matches report",
+   "ok": true,
+   "detail": "recomputed 48, reported 48"
+  },
+  {
+   "name": "descendant excluded matches report",
+   "ok": true,
+   "detail": "recomputed 0, reported 0"
+  },
+  {
+   "name": "descendant disagree matches report",
+   "ok": true,
+   "detail": "recomputed 38, reported 38"
+  },
+  {
+   "name": "descendant mechanism_match matches report",
+   "ok": true,
+   "detail": "recomputed 48, reported 48"
+  },
+  {
+   "name": "descendant rate matches report",
+   "ok": true,
+   "detail": "recomputed 0.7916666666666666"
+  },
+  {
+   "name": "descendant Wilson 95% matches report",
+   "ok": true,
+   "detail": "recomputed [0.6574109861051707, 0.8826972709582157]"
+  },
+  {
+   "name": "descendant evaluated plus excluded is 48",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "descendant at or above the 36-query floor",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "non_descendant evaluated matches report",
+   "ok": true,
+   "detail": "recomputed 44, reported 44"
+  },
+  {
+   "name": "non_descendant excluded matches report",
+   "ok": true,
+   "detail": "recomputed 4, reported 4"
+  },
+  {
+   "name": "non_descendant disagree matches report",
+   "ok": true,
+   "detail": "recomputed 0, reported 0"
+  },
+  {
+   "name": "non_descendant mechanism_match matches report",
+   "ok": true,
+   "detail": "recomputed 44, reported 44"
+  },
+  {
+   "name": "non_descendant rate matches report",
+   "ok": true,
+   "detail": "recomputed 0.0"
+  },
+  {
+   "name": "non_descendant Wilson 95% matches report",
+   "ok": true,
+   "detail": "recomputed [0.0, 0.08029560492349135]"
+  },
+  {
+   "name": "non_descendant evaluated plus excluded is 48",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "non_descendant at or above the 36-query floor",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hashes match freeze.json",
+   "ok": true,
+   "detail": "6 of 6 match"
+  },
+  {
+   "name": "cohort in report is seeds 1000 to 1047, n = 10, k = 2",
+   "ok": true
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap two rows",
+   "rejected": true
+  },
+  {
+   "name": "change one TN probability by 1e-6",
+   "rejected": true
+  },
+  {
+   "name": "drop one evaluated query",
+   "rejected": true
+  },
+  {
+   "name": "replace a cohort seed",
+   "rejected": true
+  },
+  {
+   "name": "flip one stratum label",
+   "rejected": true
+  },
+  {
+   "name": "flip one disagree flag",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.7916666666666666,
+  "primary_wilson95": [
+   0.6574109861051707,
+   0.8826972709582157
+  ],
+  "descendant": {
+   "evaluated": 48,
+   "excluded": 0,
+   "disagree": 38,
+   "rate": 0.7916666666666666,
+   "wilson95": [
+    0.6574109861051707,
+    0.8826972709582157
+   ],
+   "mechanism_match": 48,
+   "mean_abs_diff": 0.017705240276213136,
+   "max_abs_diff": 0.17459243697479016
+  },
+  "non_descendant": {
+   "evaluated": 44,
+   "excluded": 4,
+   "disagree": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.08029560492349135
+   ],
+   "mechanism_match": 44,
+   "mean_abs_diff": 0.0,
+   "max_abs_diff": 0.0
+  },
+  "h1_targets_met": true
+ },
+ "not_checked": "probabilities are not recomputed here (that needs inference); the clean rerun covers them"
+}

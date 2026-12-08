@@ -1,0 +1,370 @@
+{
+ "label": "actual local execution",
+ "slice": "development",
+ "rows": [
+  {
+   "seed": 100,
+   "descendant": true,
+   "intervened": 2,
+   "evidence": 8,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 100,
+   "descendant": false,
+   "intervened": 4,
+   "evidence": 6,
+   "p_swip": 0.5225806451612902,
+   "p_tn": 0.5225806451612902,
+   "disagree": false
+  },
+  {
+   "seed": 101,
+   "descendant": true,
+   "intervened": 8,
+   "evidence": 1,
+   "p_swip": 0.18225,
+   "p_tn": 0.18601684103087526,
+   "disagree": true
+  },
+  {
+   "seed": 101,
+   "descendant": false,
+   "intervened": 9,
+   "evidence": 4,
+   "p_swip": 0.4208823529411764,
+   "p_tn": 0.4208823529411764,
+   "disagree": false
+  },
+  {
+   "seed": 102,
+   "descendant": true,
+   "intervened": 2,
+   "evidence": 1,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 102,
+   "descendant": false,
+   "intervened": 3,
+   "evidence": 8,
+   "p_swip": 0.3951219512195124,
+   "p_tn": 0.3951219512195124,
+   "disagree": false
+  },
+  {
+   "seed": 103,
+   "descendant": true,
+   "intervened": 7,
+   "evidence": 8,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 103,
+   "descendant": false,
+   "intervened": 8,
+   "evidence": 2,
+   "p_swip": 0.5034040786674276,
+   "p_tn": 0.5034040786674276,
+   "disagree": false
+  },
+  {
+   "seed": 104,
+   "descendant": true,
+   "intervened": 5,
+   "evidence": 3,
+   "p_swip": 0.18000000000000002,
+   "p_tn": 0.19586507072905332,
+   "disagree": true
+  },
+  {
+   "seed": 104,
+   "descendant": false,
+   "intervened": 1,
+   "evidence": 2,
+   "p_swip": 0.35713125,
+   "p_tn": 0.35713125,
+   "disagree": false
+  },
+  {
+   "seed": 105,
+   "descendant": true,
+   "intervened": 5,
+   "evidence": 3,
+   "p_swip": 0.33372,
+   "p_tn": 0.34503900454406816,
+   "disagree": true
+  },
+  {
+   "seed": 105,
+   "descendant": false,
+   "intervened": 6,
+   "evidence": 3,
+   "p_swip": 0.37556490676647414,
+   "p_tn": 0.37556490676647414,
+   "disagree": false
+  },
+  {
+   "seed": 106,
+   "descendant": true,
+   "intervened": 8,
+   "evidence": 6,
+   "p_swip": 0.4565249999999999,
+   "p_tn": 0.46703324808184127,
+   "disagree": true
+  },
+  {
+   "seed": 106,
+   "descendant": false,
+   "intervened": 5,
+   "evidence": 4,
+   "p_swip": 0.41699999999999965,
+   "p_tn": 0.41699999999999965,
+   "disagree": false
+  },
+  {
+   "seed": 107,
+   "descendant": true,
+   "intervened": 4,
+   "evidence": 7,
+   "p_swip": 0.4596749999999999,
+   "p_tn": 0.4712700094961406,
+   "disagree": true
+  },
+  {
+   "seed": 107,
+   "descendant": false,
+   "intervened": 8,
+   "evidence": 5,
+   "p_swip": 0.5235910500399256,
+   "p_tn": 0.5235910500399256,
+   "disagree": false
+  },
+  {
+   "seed": 108,
+   "descendant": true,
+   "intervened": 2,
+   "evidence": 5,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 108,
+   "descendant": false,
+   "intervened": 4,
+   "evidence": 3,
+   "p_swip": 0.6086705202312135,
+   "p_tn": 0.6086705202312135,
+   "disagree": false
+  },
+  {
+   "seed": 109,
+   "descendant": true,
+   "intervened": 7,
+   "evidence": 6,
+   "p_swip": 0.28552499999999986,
+   "p_tn": 0.33008670520231187,
+   "disagree": true
+  },
+  {
+   "seed": 109,
+   "descendant": false,
+   "intervened": 7,
+   "evidence": 9,
+   "p_swip": 0.20367052023121385,
+   "p_tn": 0.20367052023121385,
+   "disagree": false
+  },
+  {
+   "seed": 110,
+   "descendant": true,
+   "intervened": 7,
+   "evidence": 4,
+   "p_swip": 0.49612500000000004,
+   "p_tn": 0.5520166898470098,
+   "disagree": true
+  },
+  {
+   "seed": 110,
+   "descendant": false,
+   "intervened": 5,
+   "evidence": 2,
+   "p_swip": 0.6290370070049655,
+   "p_tn": 0.6290370070049655,
+   "disagree": false
+  },
+  {
+   "seed": 111,
+   "descendant": true,
+   "intervened": 3,
+   "evidence": 4,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 111,
+   "descendant": false,
+   "intervened": 7,
+   "evidence": 9,
+   "p_swip": 0.5520166898470098,
+   "p_tn": 0.5520166898470098,
+   "disagree": false
+  },
+  {
+   "seed": 112,
+   "descendant": true,
+   "intervened": 4,
+   "evidence": 8,
+   "p_swip": 0.49612500000000004,
+   "p_tn": 0.5520166898470098,
+   "disagree": true
+  },
+  {
+   "seed": 112,
+   "descendant": false,
+   "skipped": "InconsistentEvidenceError"
+  },
+  {
+   "seed": 113,
+   "descendant": true,
+   "intervened": 5,
+   "evidence": 3,
+   "p_swip": 0.522,
+   "p_tn": 0.5630460575989645,
+   "disagree": true
+  },
+  {
+   "seed": 113,
+   "descendant": false,
+   "intervened": 5,
+   "evidence": 8,
+   "p_swip": 0.5736263736263736,
+   "p_tn": 0.5736263736263736,
+   "disagree": false
+  },
+  {
+   "seed": 114,
+   "descendant": true,
+   "intervened": 9,
+   "evidence": 5,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 114,
+   "descendant": false,
+   "intervened": 6,
+   "evidence": 2,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 115,
+   "descendant": true,
+   "intervened": 8,
+   "evidence": 1,
+   "p_swip": 0.26999999999999974,
+   "p_tn": 0.2937976060935795,
+   "disagree": true
+  },
+  {
+   "seed": 115,
+   "descendant": false,
+   "intervened": 9,
+   "evidence": 3,
+   "p_swip": 0.38215640053295014,
+   "p_tn": 0.38215640053295014,
+   "disagree": false
+  },
+  {
+   "seed": 116,
+   "descendant": true,
+   "intervened": 1,
+   "evidence": 2,
+   "p_swip": 0.4349999999999995,
+   "p_tn": 0.6214285714285714,
+   "disagree": true
+  },
+  {
+   "seed": 116,
+   "descendant": false,
+   "intervened": 3,
+   "evidence": 8,
+   "p_swip": 0.5511752988047808,
+   "p_tn": 0.5511752988047808,
+   "disagree": false
+  },
+  {
+   "seed": 117,
+   "descendant": true,
+   "intervened": 3,
+   "evidence": 4,
+   "p_swip": 0.0,
+   "p_tn": 0.0,
+   "disagree": false
+  },
+  {
+   "seed": 117,
+   "descendant": false,
+   "skipped": "InconsistentEvidenceError"
+  },
+  {
+   "seed": 118,
+   "descendant": true,
+   "intervened": 5,
+   "evidence": 1,
+   "p_swip": 0.14681249999999998,
+   "p_tn": 0.15194049159120313,
+   "disagree": true
+  },
+  {
+   "seed": 118,
+   "descendant": false,
+   "intervened": 1,
+   "evidence": 8,
+   "p_swip": 0.3543749999999997,
+   "p_tn": 0.3543749999999997,
+   "disagree": false
+  },
+  {
+   "seed": 119,
+   "descendant": true,
+   "intervened": 8,
+   "evidence": 1,
+   "p_swip": 0.40499999999999997,
+   "p_tn": 0.468208092485549,
+   "disagree": true
+  },
+  {
+   "seed": 119,
+   "descendant": false,
+   "intervened": 7,
+   "evidence": 5,
+   "p_swip": 0.6202751468263658,
+   "p_tn": 0.6202751468263658,
+   "disagree": false
+  }
+ ],
+ "summary": {
+  "descendant": {
+   "evaluated": 20,
+   "disagree": 13,
+   "skipped": 0
+  },
+  "non_descendant": {
+   "evaluated": 18,
+   "disagree": 0,
+   "skipped": 2
+  }
+ }
+}

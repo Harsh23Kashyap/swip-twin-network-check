@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "command": "./environment/.venv/bin/python -W ignore ./scripts/run_extension.py",
+ "started": "2026-12-05T23:52:08+05:30",
+ "finished": "2026-12-05T23:52:12+05:30",
+ "exit_code": 0,
+ "timed_out": false,
+ "outputs": [
+  "results/extension-results.json",
+  "results/extension/rows.json",
+  "results/extension/progress.jsonl",
+  "results/receipts/extension-run.json.gz"
+ ],
+ "receipts": 1
+}

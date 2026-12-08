@@ -1,0 +1,42 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked venv (environment/uv.lock, Python 3.12.13), no rebuild; python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, HOME set to the rerun directory, sealed files copied into results/rerun-1/tree",
+ "commands": [
+  "./environment/.venv/bin/python -B -W ignore ./results/rerun-1/tree/scripts/run_extension.py"
+ ],
+ "exit_code": 0,
+ "methods_rerun": [
+  "SWIP",
+  "twin network (reference)",
+  "twin network with counterfactual evidence (mechanism check)",
+  "non-descendant stratum (internal control)"
+ ],
+ "compared": [
+  "rows[*].seed",
+  "rows[*].descendant",
+  "rows[*].intervened",
+  "rows[*].evidence",
+  "rows[*].excluded",
+  "rows[*].disagree",
+  "rows[*].mechanism_match",
+  "rows[*].p_swip",
+  "rows[*].p_tn",
+  "rows[*].p_tn_cf_evidence",
+  "summary.*.evaluated",
+  "summary.*.excluded",
+  "summary.*.disagree",
+  "summary.*.mechanism_match",
+  "summary.*.rate",
+  "summary.*.wilson95"
+ ],
+ "excluded_fields": [
+  "rows[*].seconds"
+ ],
+ "tolerances": {
+  "probabilities": 1e-09,
+  "flags and counts": "exact"
+ },
+ "rows_compared": 96,
+ "matched": true,
+ "differences": []
+}
